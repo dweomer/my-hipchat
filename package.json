@@ -24,7 +24,7 @@
     "hubot-scripts": ">= 2.5.0 < 3.0.0",
     "hubot-hipchat": "~2.5.1-5",
     "jsdom": "",
-    "underscore": "1.3.3",
+    "underscore": "1.13.8",
     "htmlparser": "1.7.6",
     "scraper": "0.0.9",
     "nodepie": "0.5.0",
@@ -32,14 +32,14 @@
     "flip": "~0.1.0",
     "date-utils": ">=1.2.5",
     "githubot": "0.2.0",
-    "xml2js": "0.2.0",
+    "xml2js": "0.5.0",
     "url": "",
     "gitio": "1.0.1",
     "cheerio": "~0.12.0",
     "redis": "0.8.4",
     "tumblrbot": "0.1.0",
     "soupselect": "0.2.0",
-    "underscore.string": "2.3.0"
+    "underscore.string": "3.3.5"
   },
   "engines": {
     "node": ">= 0.8.x",
